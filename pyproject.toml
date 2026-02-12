@@ -1,0 +1,11 @@
+[project]
+name = "vigilant-cost-profiler"
+version = "0.1.0"
+description = "Financial forensics for the Modern Data Stack"
+authors = [{ name="Vanel", email="vanel@vigilant.infra" }]
+dependencies = [
+    "dbt-core",
+    "duckdb",
+    "pandas",
+    "rich"
+]
