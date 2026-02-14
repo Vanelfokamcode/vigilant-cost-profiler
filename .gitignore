@@ -14,3 +14,4 @@ venv/
 
 # Backups
 temp_backup/
+venv/
