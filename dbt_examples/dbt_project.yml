@@ -1,0 +1,10 @@
+name: 'cost_demo'
+version: '1.0.0'
+
+query-comment:
+  comment: '{{ {"dbt_model": model.name, "dbt_env": target.name, "cost_center": "analytics"} | tojson }}'
+  append: true
+
+models:
+  cost_demo:
+    +materialized: table
